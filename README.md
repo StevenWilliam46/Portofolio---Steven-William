@@ -7,7 +7,7 @@
     <a href="mailto:emailkamu@example.com"><img src="https://img.shields.io/badge/📩_Email_Me-1F2937?style=for-the-badge&logoColor=white" alt="Email" /></a>
     <a href="https://github.com/AceSaga99"><img src="https://img.shields.io/badge/💻_GitHub-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
     <a href="https://acesaga99.itch.io"><img src="https://img.shields.io/badge/🎮_itch.io-1F2937?style=for-the-badge&logo=itch.io&logoColor=FA5C5C" alt="itch.io" /></a>
-    <a href="https://youtube.com"><img src="https://img.shields.io/badge/📺_YouTube-1F2937?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
+    <a href="https://www.youtube.com/@acesaga9955"><img src="https://img.shields.io/badge/📺_YouTube-1F2937?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
   </p>
 </div>
 
@@ -84,7 +84,7 @@
 <table>
   <tr>
     <th width="50%">⚔️ Oddyseus: Journey's End</th>
-    <th width="50%">🗡️ 2D Top-Down RPG (Godot)</th>
+    <th width="50%">🗡️ The Last Knight Of Camelot</th>
   </tr>
   <tr>
     <td align="center">
@@ -96,12 +96,12 @@
   </tr>
   <tr>
     <td valign="top">
-      A team-developed adventure game project exhibited at BINUS Festival. Acting as the <b>Game Programmer</b>, I implemented core gameplay systems, character mechanics, and OOP-based game logic.<br/><br/>
+      A team-developed adventure game project exhibited at BINUS Festival. Odysseus: Journey’s End is a party-building, resource-management roguelite RPG inspired by Homer’s Odyssey. Leading your crew from Troy to Ithaca across Campaign and roguelite Dungeon modes, you manage Men and Food while battling divine threats in speed-based, turn-based combat with a 4-character role and myth-based affinity system. Acting as the <b>Game Programmer</b>, I implemented core gameplay systems, character mechanics, and OOP-based game logic.<br/><br/>
       <code>Unity</code> • <code>C# OOP</code> • <code>Team Project</code>
     </td>
     <td valign="top">
-      A top-down 2D RPG prototype built in <b>Godot Engine</b> featuring custom sprite assets, smooth movement mechanics, interaction triggers, and modular GDScript architecture.<br/><br/>
-      <code>Godot Engine</code> • <code>GDScript</code> • <code>2D RPG</code>
+      The Last Knight: Camelot is a 2D top-down RPG in which the main character—a knight—journeys to protect his castle from monster attacks. The game currently features one world and includes a resource-based economy; players can obtain healing, while the available weaponry is limited to a single, developer-assigned weapon.<br/><br/>
+      <code>Godot Engine</code> • <code>GDScript</code> • <code>Top Down 2D RPG</code> • <code>Solo Developer</code>
     </td>
   </tr>
   <tr>
@@ -118,8 +118,8 @@
 
 <table>
   <tr>
-    <th width="50%">🚀 Space Survival Serious Game</th>
-    <th width="50%">🎯 Roblox Game Project</th>
+    <th width="50%"> Lone Wolf 🐺 </th>
+    <th width="50%"> Last Mile </th>
   </tr>
   <tr>
     <td align="center">
